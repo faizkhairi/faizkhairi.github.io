@@ -10,8 +10,9 @@ const serverEntry = resolve(root, "dist-ssr/entry-server.js");
 
 const ROOT_MARKER = '<div id="root"></div>';
 const HEAD_END = "</head>";
+const SECTION_IDS = ["about", "projects", "skills", "experience", "contact"];
 
-const { render, jsonLd, profile, projects } = await import(pathToFileURL(serverEntry).href);
+const { render, jsonLd, profile, projects, SITE_URL } = await import(pathToFileURL(serverEntry).href);
 
 const template = readFileSync(indexPath, "utf8");
 if (template.split(ROOT_MARKER).length !== 2) {
@@ -53,6 +54,15 @@ for (const { title } of projects) {
   if (!rootText.includes(title)) problems.push(`root text lacks project title "${title}"`);
 }
 
+for (const id of SECTION_IDS) {
+  if (!new RegExp(String.raw`<section[^>]*\sid="${id}"`).test(rootHtml)) problems.push(`root lacks section id "${id}"`);
+}
+
+const canonical = written.match(/<link rel="canonical" href="([^"]*)"/)?.[1];
+if (canonical !== SITE_URL) problems.push(`canonical href is ${canonical}, expected ${SITE_URL}`);
+const ogUrl = written.match(/<meta property="og:url" content="([^"]*)"/)?.[1];
+if (ogUrl !== SITE_URL) problems.push(`og:url content is ${ogUrl}, expected ${SITE_URL}`);
+
 const ldMatch = written.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
 if (!ldMatch) {
   problems.push("JSON-LD block missing");
@@ -60,6 +70,8 @@ if (!ldMatch) {
   try {
     const parsed = JSON.parse(ldMatch[1]);
     if (parsed.name !== profile.name) problems.push("JSON-LD name does not match profile");
+    if (parsed["@type"] !== "Person") problems.push(`JSON-LD @type is ${parsed["@type"]}, expected Person`);
+    if (parsed.url !== SITE_URL) problems.push(`JSON-LD url is ${parsed.url}, expected ${SITE_URL}`);
   } catch (err) {
     problems.push(`JSON-LD does not parse: ${err.message}`);
   }

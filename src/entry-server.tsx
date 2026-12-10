@@ -21,6 +21,7 @@ export function jsonLd() {
     name: profile.name,
     jobTitle: profile.title,
     url: SITE_URL,
+    image: `${SITE_URL}profile.png`,
     sameAs: [profile.github, profile.linkedin, profile.npm, DEVTO_URL],
   };
 }
