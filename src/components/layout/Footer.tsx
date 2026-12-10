@@ -13,7 +13,7 @@ export function Footer() {
     <footer className="border-t border-border/50 bg-muted/30">
       <div className="mx-auto flex max-w-6xl flex-col items-center gap-4 px-6 py-8 sm:flex-row sm:justify-between">
         <p className="text-sm text-muted-foreground">
-          &copy; {new Date().getFullYear()} {profile.name}. Built with React + Vite + Tailwind.
+          &copy; <span suppressHydrationWarning>{new Date().getFullYear()}</span> {profile.name}. Built with React + Vite + Tailwind.
         </p>
         <div className="flex gap-4">
           {links.map(({ icon: Icon, href, label }) => (
