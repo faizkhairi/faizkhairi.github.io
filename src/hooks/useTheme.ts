@@ -23,14 +23,24 @@ export function useTheme() {
   const toggleTheme = useCallback(() => {
     const next = theme === "dark" ? "light" : "dark";
     document.documentElement.classList.toggle("dark", next === "dark");
-    localStorage.setItem("theme", next);
+    try {
+      localStorage.setItem("theme", next);
+    } catch {
+      // Storage blocked (private mode, disabled cookies): the toggle still applies for this visit.
+    }
   }, [theme]);
 
   return { theme, toggleTheme };
 }
 
+// Same logic and storage key as the inline script in index.html, which applies it before first paint.
 export function initTheme() {
-  const saved = localStorage.getItem("theme");
+  let saved: string | null = null;
+  try {
+    saved = localStorage.getItem("theme");
+  } catch {
+    // Storage blocked: fall back to the system preference.
+  }
   const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
   const isDark = saved === "dark" || (!saved && prefersDark);
   document.documentElement.classList.toggle("dark", isDark);

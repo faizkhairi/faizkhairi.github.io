@@ -62,6 +62,9 @@ const canonical = written.match(/<link rel="canonical" href="([^"]*)"/)?.[1];
 if (canonical !== SITE_URL) problems.push(`canonical href is ${canonical}, expected ${SITE_URL}`);
 const ogUrl = written.match(/<meta property="og:url" content="([^"]*)"/)?.[1];
 if (ogUrl !== SITE_URL) problems.push(`og:url content is ${ogUrl}, expected ${SITE_URL}`);
+const IMAGE_URL = `${SITE_URL}profile.png`;
+const ogImage = written.match(/<meta property="og:image" content="([^"]*)"/)?.[1];
+if (ogImage !== IMAGE_URL) problems.push(`og:image content is ${ogImage}, expected ${IMAGE_URL}`);
 
 const ldMatch = written.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
 if (!ldMatch) {
@@ -72,6 +75,7 @@ if (!ldMatch) {
     if (parsed.name !== profile.name) problems.push("JSON-LD name does not match profile");
     if (parsed["@type"] !== "Person") problems.push(`JSON-LD @type is ${parsed["@type"]}, expected Person`);
     if (parsed.url !== SITE_URL) problems.push(`JSON-LD url is ${parsed.url}, expected ${SITE_URL}`);
+    if (parsed.image !== IMAGE_URL) problems.push(`JSON-LD image is ${parsed.image}, expected ${IMAGE_URL}`);
   } catch (err) {
     problems.push(`JSON-LD does not parse: ${err.message}`);
   }
