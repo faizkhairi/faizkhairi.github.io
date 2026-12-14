@@ -139,7 +139,7 @@ export const projects: Project[] = [
   {
     title: "migra-cli",
     description:
-      "Database migration management CLI with rollback support, destructive operation safety checks, SQL templates, and multi-database support.",
+      "Database migration management CLI with transactional rollback, destructive operation safety checks, a MySQL lint for locking ALTER TABLE operations, SQL templates, and multi-database support.",
     tech: ["TypeScript", "Commander.js", "Knex.js", "SQLite", "PostgreSQL", "MySQL"],
     githubUrl: "https://github.com/faizkhairi/migra-cli",
     npmInstall: "npm i -g @faizkhairi/migra-cli",
