@@ -21,7 +21,7 @@ export const about = {
     { label: "Experience", value: "4+ years" },
     { label: "Projects Shipped", value: "17" },
     { label: "Published Packages", value: "6" },
-    { label: "Passing Tests", value: "100+" },
+    { label: "Merged Upstream PRs", value: "13" },
   ],
 };
 
