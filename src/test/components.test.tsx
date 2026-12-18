@@ -33,8 +33,10 @@ describe("About", () => {
 
   it("renders highlight stats", () => {
     render(<About />);
-    expect(screen.getByText("2016")).toBeInTheDocument();
-    expect(screen.getByText("Building Since")).toBeInTheDocument();
+    expect(screen.getByText("4+ years")).toBeInTheDocument();
+    expect(screen.getByText("Experience")).toBeInTheDocument();
+    expect(screen.queryByText("2016")).not.toBeInTheDocument();
+    expect(screen.queryByText("Building Since")).not.toBeInTheDocument();
     expect(screen.queryByText("Years Experience")).not.toBeInTheDocument();
   });
 });

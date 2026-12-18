@@ -16,9 +16,9 @@ export const profile = {
 };
 
 export const about = {
-  summary: `Senior full-stack software engineer (TypeScript, Nuxt/Vue, NestJS, MySQL, AWS) who also leads DevOps and infrastructure. I have been building web systems since 2016 and hold a Bachelor of IT in Software Engineering (Universiti Kuala Lumpur, 2024). On a government digital platform I laid the team's groundwork: I took over the core codebases, wrote their first CI/CD pipelines and developer guides, and trained the team on Git. I designed, built and lead its integration hub, an API gateway and job engine that links about 10 external systems, and I ran its releases across five environments on AWS. I also deliver in Java/Spring Boot and PHP/Laravel. On my own time I build open-source tools, with 17 production projects, 6 published packages (5 npm + 1 PyPI), and 2,000+ npm downloads, plus 13 merged upstream PRs (nuxt/ui, biomejs/biome, langgenius/dify, directus, and others).`,
+  summary: `Senior full-stack software engineer (TypeScript, Nuxt/Vue, NestJS, MySQL, AWS) who also leads DevOps and infrastructure. I have 4+ years of experience building web systems and hold a Bachelor of IT in Software Engineering (Universiti Kuala Lumpur, 2024). On a government digital platform I laid the team's groundwork: I took over the core codebases, wrote their first CI/CD pipelines and developer guides, and trained the team on Git. I designed, built and lead its integration hub, an API gateway and job engine that links about 10 external systems, and I ran its releases across five environments on AWS. I also deliver in Java/Spring Boot and PHP/Laravel. On my own time I build open-source tools, with 17 production projects, 6 published packages (5 npm + 1 PyPI), plus 13 merged upstream PRs (nuxt/ui, biomejs/biome, langgenius/dify, directus, and others).`,
   highlights: [
-    { label: "Building Since", value: "2016" },
+    { label: "Experience", value: "4+ years" },
     { label: "Projects Shipped", value: "17" },
     { label: "Published Packages", value: "6" },
     { label: "Passing Tests", value: "100+" },
@@ -222,7 +222,7 @@ export const skills: Skill[] = [
   },
   {
     category: "AI / ML",
-    items: ["Vercel AI SDK", "OpenAI GPT-4o", "Claude Sonnet", "Self-hosted vLLM", "RAG", "Streaming AI", "Custom Prompts"],
+    items: ["Vercel AI SDK", "OpenAI API", "Claude Sonnet", "Self-hosted vLLM", "RAG", "Streaming AI", "Custom Prompts"],
   },
   {
     category: "Database",
@@ -284,12 +284,12 @@ export const experiences: Experience[] = [
     description:
       "Side projects and upstream contributions on my own time: web apps, a mobile app, and published npm and PyPI packages.",
     achievements: [
-      "Shipped 17 projects with 100+ passing tests: web apps, mobile app, npm/PyPI packages",
-      "Published 6 packages to npm + PyPI registries (3 CLIs, 2 JS libraries, 1 Python package) with 2,000+ total npm downloads",
+      "Shipped 17 projects: web apps, mobile app, npm/PyPI packages",
+      "Published 6 packages to npm + PyPI registries (3 CLIs, 2 JS libraries, 1 Python package)",
       "Contributed 13 merged PRs across 10 open-source repos: nuxt/ui (×2), biomejs/biome (×2), langgenius/dify, directus/directus, wevm/wagmi, microsoft/physical-ai-toolchain, nusmods, and others",
       "CI-tested public starters: Spring Boot + Vue (Java 25, Spring Security, JUnit 5, Testcontainers) and Laravel + Vue (Inertia, Sanctum, PHPUnit, PHPStan, Playwright)",
       "Built multi-provider AI code review system (OpenAI + Claude) with streaming output",
-      "Configured CI/CD pipelines for all projects using GitHub Actions",
+      "Set up CI/CD pipelines (lint, test, build) for the published packages and starters using GitHub Actions",
     ],
     tech: ["Next.js", "React 19", "Vercel AI SDK", "Prisma ORM", "Auth.js", "TypeScript", "Rust", "Vitest", "GitHub Actions"],
   },
