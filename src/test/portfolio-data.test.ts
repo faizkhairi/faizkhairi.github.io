@@ -66,9 +66,9 @@ describe("portfolio data", () => {
       });
     });
 
-    it("web projects have live URLs, except those not yet deployed", () => {
-      const notDeployed = ["ApprovalKit"];
-      const webProjects = projects.filter((p) => p.type === "web" && !notDeployed.includes(p.title));
+    it("web projects have live URLs, except those with no public demo", () => {
+      const noDemo = ["ApprovalKit", "Short URL"];
+      const webProjects = projects.filter((p) => p.type === "web" && !noDemo.includes(p.title));
       expect(webProjects.length).toBeGreaterThan(0);
       webProjects.forEach((p) => {
         expect(p.liveUrl).toMatch(/^https:\/\//);
