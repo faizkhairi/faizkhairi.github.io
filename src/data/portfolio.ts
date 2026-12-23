@@ -2,8 +2,8 @@ export const profile = {
   name: "Faiz Khairi",
   title: "Senior Full-Stack Software Engineer",
   taglines: [
-    "Building production-grade systems",
-    "Shipping 17 projects across web & mobile",
+    "Building web systems",
+    "Shipping 18 projects across web & mobile",
     "Contributing to nuxt/ui, biome & dify",
     "Integrating AI into products",
     "Leading CI/CD and releases",
@@ -16,12 +16,12 @@ export const profile = {
 };
 
 export const about = {
-  summary: `Senior full-stack software engineer (TypeScript, Nuxt/Vue, NestJS, MySQL, AWS) who also leads DevOps and infrastructure. I have been building web systems since 2016 and hold a Bachelor of IT in Software Engineering (Universiti Kuala Lumpur, 2024). On a government digital platform I laid the team's groundwork: I took over the core codebases, wrote their first CI/CD pipelines and developer guides, and trained the team on Git. I designed, built and lead its integration hub, an API gateway and job engine that links about 10 external systems, and I ran its releases across five environments on AWS. I also deliver in Java/Spring Boot and PHP/Laravel. On my own time I build open-source tools, with 17 production projects, 6 published packages (5 npm + 1 PyPI), and 2,000+ npm downloads, plus 13 merged upstream PRs (nuxt/ui, biomejs/biome, langgenius/dify, directus, and others).`,
+  summary: `Senior full-stack software engineer (TypeScript, Nuxt/Vue, NestJS, MySQL, AWS) who also leads DevOps and infrastructure. I have 4+ years of experience building web systems and hold a Bachelor of IT in Software Engineering (Universiti Kuala Lumpur, 2024). On a government digital platform I laid the team's groundwork: I took over the core codebases, wrote their first CI/CD pipelines and developer guides, and trained the team on Git. I designed, built and lead its integration hub, an API gateway and job engine that links about 10 external systems, and I ran its releases across five environments on AWS. I also deliver in Java/Spring Boot and PHP/Laravel. On my own time I have built 18 projects and published 6 packages (5 npm, 1 PyPI), and I have 15 merged upstream PRs (nuxt/ui, biomejs/biome, langgenius/dify, directus, and others).`,
   highlights: [
-    { label: "Building Since", value: "2016" },
-    { label: "Projects Shipped", value: "17" },
+    { label: "Years in Production", value: "4+" },
+    { label: "Projects Shipped", value: "18" },
     { label: "Published Packages", value: "6" },
-    { label: "Passing Tests", value: "100+" },
+    { label: "Merged Upstream PRs", value: "15" },
   ],
 };
 
@@ -41,16 +41,25 @@ export const projects: Project[] = [
     title: "Interchange",
     description:
       "Vendor-neutral integration platform and API gateway. Partners call one entry point that authenticates them per system, rate-limits and logs every request, while outbound and scheduled work runs from a Postgres job queue with retries, dead letters and alerts. The live demo runs the whole admin console in your browser as Admin, Operator or Viewer.",
-    tech: ["Next.js 16", "TypeScript", "Drizzle ORM", "Neon PostgreSQL", "Zod v4", "QStash", "Playwright"],
+    tech: ["Next.js 16", "TypeScript", "Drizzle ORM", "Neon PostgreSQL", "Zod v4", "QStash"],
     githubUrl: "https://github.com/faizkhairi/interchange-demo",
     liveUrl: "https://interchange-livid.vercel.app/demo",
     type: "web",
     featured: true,
   },
   {
+    title: "claude-code-blueprint",
+    description:
+      "Hooks, agents, skills and rules for Claude Code, with an installable guards-only plugin.",
+    tech: ["Claude Code", "Bash", "Python", "gitleaks"],
+    githubUrl: "https://github.com/faizkhairi/claude-code-blueprint",
+    type: "infra",
+    featured: true,
+  },
+  {
     title: "consensus-lab",
     description:
-      "Deterministic Raft consensus simulator in the browser: crash servers and partition the network while a live oracle checks every safety property, switch on one of three classic Raft bugs, and let a seeded fuzzer find the failing run and shrink it to one or two faults.",
+      "Deterministic Raft consensus simulator in the browser: crash servers and partition the network while a live oracle checks every safety property, switch on one of three classic Raft bugs, and let a seeded fuzzer find the failing run and shrink its fault schedule, often to one or two faults.",
     tech: ["TypeScript", "React 19", "Vite", "Web Workers", "fast-check", "Playwright"],
     githubUrl: "https://github.com/faizkhairi/consensus-lab",
     liveUrl: "https://faizkhairi.github.io/consensus-lab/",
@@ -60,8 +69,8 @@ export const projects: Project[] = [
   {
     title: "ApprovalKit",
     description:
-      "Multi-step approval workflow builder for teams: configurable multi-tenant workflows with ANY/ALL approval modes, snapshotted approvers, append-only audit logs, and a real-time inbox for approvers.",
-    tech: ["Next.js 16", "Prisma 7", "Neon PostgreSQL", "NextAuth v5", "QStash", "Zod v4", "Shadcn/ui", "TypeScript"],
+      "Multi-step approval workflow builder: organization-scoped workflows with ANY/ALL approval modes, snapshotted approvers, append-only audit logs, and an in-app inbox for approvers.",
+    tech: ["Next.js 16", "Prisma 7", "Neon PostgreSQL", "NextAuth v5", "Zod v4", "Shadcn/ui", "TypeScript"],
     githubUrl: "https://github.com/faizkhairi/approvalworkflow",
     type: "web",
     featured: true,
@@ -79,20 +88,10 @@ export const projects: Project[] = [
   {
     title: "AI Code Reviewer",
     description:
-      "AI code review tool + GitHub App bot. Paste code for instant streaming review, or install the bot to auto-review every pull request. Supports GPT-4o and Claude Sonnet with 4 review types across 19 languages.",
+      "AI code review tool. Paste code for a streaming review with your own OpenAI or Anthropic key, or try demo mode without one. Supports GPT-4o and Claude Sonnet with 4 review types across 19 languages. The repo also includes a GitHub App that reviews pull requests with GPT-4o.",
     tech: ["Next.js 16", "GitHub App", "Prisma 7", "Neon PostgreSQL", "NextAuth v5", "QStash", "Vercel AI SDK", "TypeScript"],
     liveUrl: "https://ai-code-reviewer-two-pi.vercel.app",
     githubUrl: "https://github.com/faizkhairi/ai-code-reviewer",
-    type: "web",
-    featured: true,
-  },
-  {
-    title: "Short URL",
-    description:
-      "URL shortener with comprehensive click analytics, QR code generation, and real-time dashboard. Built with Prisma 7 and Neon serverless PostgreSQL.",
-    tech: ["Next.js 16", "Prisma 7", "Neon PostgreSQL", "Recharts", "TypeScript", "Tailwind"],
-    liveUrl: "https://short-url-livid-six.vercel.app",
-    githubUrl: "https://github.com/faizkhairi/short-url",
     type: "web",
     featured: true,
   },
@@ -130,7 +129,7 @@ export const projects: Project[] = [
     title: "loadtest-cli",
     description:
       "CLI tool for benchmarking HTTP endpoints with concurrent requests, latency percentiles (p50/p95/p99), and HTML reports.",
-    tech: ["TypeScript", "Commander.js", "undici", "Chart.js", "chalk"],
+    tech: ["TypeScript", "Commander.js", "Node fetch", "Chart.js", "chalk"],
     githubUrl: "https://github.com/faizkhairi/loadtest-cli",
     npmInstall: "npm i -g @faizkhairi/loadtest-cli",
     type: "cli",
@@ -139,7 +138,7 @@ export const projects: Project[] = [
   {
     title: "migra-cli",
     description:
-      "Database migration management CLI with transactional rollback, destructive operation safety checks, a MySQL lint for locking ALTER TABLE operations, SQL templates, and multi-database support.",
+      "Database migration management CLI with per-migration transactions, rollback, a destructive-statement gate, a MySQL lint for locking ALTER TABLE operations, SQL templates, and multi-database support.",
     tech: ["TypeScript", "Commander.js", "Knex.js", "SQLite", "PostgreSQL", "MySQL"],
     githubUrl: "https://github.com/faizkhairi/migra-cli",
     npmInstall: "npm i -g @faizkhairi/migra-cli",
@@ -147,9 +146,19 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    title: "envguard",
+    description:
+      "Audits environment variables: finds missing, unused, undocumented and empty ones.",
+    tech: ["TypeScript", "Node.js", "Zero Dependencies"],
+    githubUrl: "https://github.com/faizkhairi/envguard",
+    npmInstall: "npm i -g @faizkhairi/envguard",
+    type: "cli",
+    featured: true,
+  },
+  {
     title: "dev-companion",
     description:
-      "100% offline developer toolkit for mobile: HTTP client, JSON formatter, base64/URL encoding, SHA hashing, regex tester, timestamp converter, and color tools.",
+      "Developer toolkit for mobile that works offline (the HTTP client needs a network): HTTP client, JSON formatter, base64/URL encoding, SHA hashing, regex tester, timestamp converter, and color tools.",
     tech: ["Expo 54", "React Native", "NativeWind", "Gluestack UI", "Zustand", "TypeScript"],
     githubUrl: "https://github.com/faizkhairi/dev-companion",
     type: "mobile",
@@ -158,7 +167,7 @@ export const projects: Project[] = [
   {
     title: "fetch-backoff",
     description:
-      "Zero-dependency fetch wrapper with configurable retry, exponential backoff, jitter, 202-polling, and circuit timeout. Drop-in replacement for native fetch.",
+      "Zero-dependency fetch wrapper with retry for idempotent methods, exponential backoff, jitter, 202 polling and per-request timeouts.",
     tech: ["TypeScript", "Vitest", "tsup", "Zero Dependencies"],
     githubUrl: "https://github.com/faizkhairi/fetch-backoff",
     npmInstall: "npm install fetch-backoff",
@@ -189,8 +198,8 @@ export const projects: Project[] = [
   {
     title: "Microservices Demo",
     description:
-      "Production-grade microservices platform with 6 NestJS services, API Gateway, BullMQ job queues, and Docker Compose orchestration.",
-    tech: ["NestJS", "Nuxt 4", "Prisma", "PostgreSQL", "Redis", "Docker", "BullMQ"],
+      "Reference implementation of microservices patterns with 7 NestJS services including an API gateway, BullMQ job queues, Kafka events, and Docker Compose orchestration.",
+    tech: ["NestJS", "Prisma", "PostgreSQL", "Redis", "Kafka", "Docker", "BullMQ"],
     githubUrl: "https://github.com/faizkhairi/microservices-demo",
     type: "infra",
     featured: false,
@@ -222,7 +231,7 @@ export const skills: Skill[] = [
   },
   {
     category: "AI / ML",
-    items: ["Vercel AI SDK", "OpenAI GPT-4o", "Claude Sonnet", "Self-hosted vLLM", "RAG", "Streaming AI", "Custom Prompts"],
+    items: ["Vercel AI SDK", "OpenAI API", "Claude Sonnet", "Self-hosted vLLM", "RAG", "Streaming responses", "Prompt design"],
   },
   {
     category: "Database",
@@ -270,7 +279,7 @@ export const experiences: Experience[] = [
       "Co-built the clickable prototype, then took over the core NestJS and Nuxt codebases and laid the groundwork the team built on: the first CI/CD pipelines, the frontend Docker setup, developer guides, shared patterns and worked examples",
       "Owned CI/CD and releases for 10 services across 5 environments with Gitea Actions; codified the production AWS ECS stacks (EC2 launch type) as CloudFormation with drift checks and automated deploys, then trained the in-house DevOps team to run them",
       "Reviewed the team's pull requests and trained engineers on the Git workflow",
-      "Contained an attack on the self-hosted Git server and took AWS Security Hub critical controls from 9 failing to 0",
+      "Led security hardening of the self-hosted Git server and AWS accounts",
       "Cut slow listing endpoints from about 20 s to under 100 ms by rewriting MySQL queries and adding an index",
       "AIDevX: deployed a self-hosted LLM stack (vLLM) on a client GPU server with a Podman CD pipeline; React, Vite, LLM + RAG",
     ],
@@ -284,12 +293,12 @@ export const experiences: Experience[] = [
     description:
       "Side projects and upstream contributions on my own time: web apps, a mobile app, and published npm and PyPI packages.",
     achievements: [
-      "Shipped 17 projects with 100+ passing tests: web apps, mobile app, npm/PyPI packages",
-      "Published 6 packages to npm + PyPI registries (3 CLIs, 2 JS libraries, 1 Python package) with 2,000+ total npm downloads",
-      "Contributed 13 merged PRs across 10 open-source repos: nuxt/ui (×2), biomejs/biome (×2), langgenius/dify, directus/directus, wevm/wagmi, microsoft/physical-ai-toolchain, nusmods, and others",
+      "Shipped 18 projects: web apps, mobile app, npm/PyPI packages",
+      "Published 6 packages to npm + PyPI registries (3 CLIs, 2 JS libraries, 1 Python package)",
+      "Contributed 15 merged PRs across 11 open-source repos: nuxt/ui (×2), biomejs/biome (×2), nusmods (×2), langgenius/dify, directus/directus, wevm/wagmi, microsoft/physical-ai-toolchain, eslint-stylistic, and others",
       "CI-tested public starters: Spring Boot + Vue (Java 25, Spring Security, JUnit 5, Testcontainers) and Laravel + Vue (Inertia, Sanctum, PHPUnit, PHPStan, Playwright)",
       "Built multi-provider AI code review system (OpenAI + Claude) with streaming output",
-      "Configured CI/CD pipelines for all projects using GitHub Actions",
+      "Set up CI for the packages and starters, and tag-based npm release workflows, using GitHub Actions",
     ],
     tech: ["Next.js", "React 19", "Vercel AI SDK", "Prisma ORM", "Auth.js", "TypeScript", "Rust", "Vitest", "GitHub Actions"],
   },
@@ -331,7 +340,7 @@ export const experiences: Experience[] = [
       "Developed internal web apps using Java, Spring Boot, and Vue.js",
       "Implemented WBS sequences to improve project tracking for Project Department",
       "Maintained and optimized existing applications with bug fixes and enhancements",
-      "Participated in code reviews and documentation to ensure code quality",
+      "Participated in code reviews and wrote documentation",
     ],
     tech: ["Java", "Spring Boot", "Vue.js", "HTML", "CSS", "Git"],
   },

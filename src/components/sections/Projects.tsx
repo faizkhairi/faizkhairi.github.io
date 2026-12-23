@@ -95,8 +95,7 @@ export function Projects() {
           </h2>
           <h3 className="mb-4 text-3xl font-bold sm:text-4xl">What I've Built</h3>
           <p className="mb-12 max-w-2xl text-muted-foreground">
-            Production applications, published npm packages, and infrastructure demos, all with
-            live deployments, automated tests, and CI/CD pipelines.
+            Web apps, published npm and PyPI packages, and infrastructure demos.
           </p>
         </motion.div>
 
@@ -126,7 +125,7 @@ export function Projects() {
         >
           <Package size={16} />
           <span>
-            Plus 5 production-ready boilerplate templates on{" "}
+            Plus 5 boilerplate templates on{" "}
             <a
               href="https://github.com/faizkhairi"
               target="_blank"

@@ -33,8 +33,10 @@ describe("About", () => {
 
   it("renders highlight stats", () => {
     render(<About />);
-    expect(screen.getByText("2016")).toBeInTheDocument();
-    expect(screen.getByText("Building Since")).toBeInTheDocument();
+    expect(screen.getByText("4+")).toBeInTheDocument();
+    expect(screen.getByText("Years in Production")).toBeInTheDocument();
+    expect(screen.queryByText("2016")).not.toBeInTheDocument();
+    expect(screen.queryByText("Building Since")).not.toBeInTheDocument();
     expect(screen.queryByText("Years Experience")).not.toBeInTheDocument();
   });
 });
@@ -48,7 +50,8 @@ describe("Projects", () => {
   it("renders project titles", () => {
     render(<Projects />);
     expect(screen.getByText("AI Code Reviewer")).toBeInTheDocument();
-    expect(screen.getByText("Short URL")).toBeInTheDocument();
+    expect(screen.getByText("Invoicify")).toBeInTheDocument();
+    expect(screen.queryByText("Short URL")).not.toBeInTheDocument();
   });
 
   it("renders project type badges", () => {

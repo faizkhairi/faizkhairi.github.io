@@ -50,7 +50,7 @@ describe("portfolio data", () => {
       const count = String(projects.length);
       expect(about.highlights.find((h) => h.label === "Projects Shipped")?.value).toBe(count);
       expect(profile.taglines.join(" ")).toContain(`Shipping ${count} projects`);
-      expect(about.summary).toContain(`with ${count} production projects`);
+      expect(about.summary).toContain(`I have built ${count} projects`);
       expect(experiences.flatMap((e) => e.achievements).join(" ")).toContain(`Shipped ${count} projects`);
     });
 
@@ -66,9 +66,9 @@ describe("portfolio data", () => {
       });
     });
 
-    it("web projects have live URLs, except those not yet deployed", () => {
-      const notDeployed = ["ApprovalKit"];
-      const webProjects = projects.filter((p) => p.type === "web" && !notDeployed.includes(p.title));
+    it("web projects have live URLs, except those with no public demo", () => {
+      const noDemo = ["ApprovalKit"];
+      const webProjects = projects.filter((p) => p.type === "web" && !noDemo.includes(p.title));
       expect(webProjects.length).toBeGreaterThan(0);
       webProjects.forEach((p) => {
         expect(p.liveUrl).toMatch(/^https:\/\//);

@@ -16,7 +16,7 @@ export function Skills() {
           </h2>
           <h3 className="mb-4 text-3xl font-bold sm:text-4xl">Tech Stack</h3>
           <p className="mb-12 max-w-2xl text-muted-foreground">
-            Technologies I use daily in enterprise systems and personal projects.
+            Technologies I use at work and in personal projects.
           </p>
         </motion.div>
 
