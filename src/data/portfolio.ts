@@ -2,8 +2,8 @@ export const profile = {
   name: "Faiz Khairi",
   title: "Senior Full-Stack Software Engineer",
   taglines: [
-    "Building production-grade systems",
-    "Shipping 17 projects across web & mobile",
+    "Building web systems",
+    "Shipping 18 projects across web & mobile",
     "Contributing to nuxt/ui, biome & dify",
     "Integrating AI into products",
     "Leading CI/CD and releases",
@@ -16,10 +16,10 @@ export const profile = {
 };
 
 export const about = {
-  summary: `Senior full-stack software engineer (TypeScript, Nuxt/Vue, NestJS, MySQL, AWS) who also leads DevOps and infrastructure. I have 4+ years of experience building web systems and hold a Bachelor of IT in Software Engineering (Universiti Kuala Lumpur, 2024). On a government digital platform I laid the team's groundwork: I took over the core codebases, wrote their first CI/CD pipelines and developer guides, and trained the team on Git. I designed, built and lead its integration hub, an API gateway and job engine that links about 10 external systems, and I ran its releases across five environments on AWS. I also deliver in Java/Spring Boot and PHP/Laravel. On my own time I build open-source tools, with 17 production projects, 6 published packages (5 npm + 1 PyPI), plus 15 merged upstream PRs (nuxt/ui, biomejs/biome, langgenius/dify, directus, and others).`,
+  summary: `Senior full-stack software engineer (TypeScript, Nuxt/Vue, NestJS, MySQL, AWS) who also leads DevOps and infrastructure. I have 4+ years of experience building web systems and hold a Bachelor of IT in Software Engineering (Universiti Kuala Lumpur, 2024). On a government digital platform I laid the team's groundwork: I took over the core codebases, wrote their first CI/CD pipelines and developer guides, and trained the team on Git. I designed, built and lead its integration hub, an API gateway and job engine that links about 10 external systems, and I ran its releases across five environments on AWS. I also deliver in Java/Spring Boot and PHP/Laravel. On my own time I have built 18 projects and published 6 packages (5 npm, 1 PyPI), and I have 15 merged upstream PRs (nuxt/ui, biomejs/biome, langgenius/dify, directus, and others).`,
   highlights: [
-    { label: "Experience", value: "4+ years" },
-    { label: "Projects Shipped", value: "17" },
+    { label: "Years in Production", value: "4+" },
+    { label: "Projects Shipped", value: "18" },
     { label: "Published Packages", value: "6" },
     { label: "Merged Upstream PRs", value: "15" },
   ],
@@ -45,6 +45,15 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/faizkhairi/interchange-demo",
     liveUrl: "https://interchange-livid.vercel.app/demo",
     type: "web",
+    featured: true,
+  },
+  {
+    title: "claude-code-blueprint",
+    description:
+      "Hooks, agents, skills and rules for Claude Code, with an installable guards-only plugin.",
+    tech: ["Claude Code", "Bash", "Python", "gitleaks"],
+    githubUrl: "https://github.com/faizkhairi/claude-code-blueprint",
+    type: "infra",
     featured: true,
   },
   {
@@ -189,8 +198,8 @@ export const projects: Project[] = [
   {
     title: "Microservices Demo",
     description:
-      "Production-grade microservices platform with 6 NestJS services, API Gateway, BullMQ job queues, and Docker Compose orchestration.",
-    tech: ["NestJS", "Nuxt 4", "Prisma", "PostgreSQL", "Redis", "Docker", "BullMQ"],
+      "Reference implementation of microservices patterns with 7 NestJS services including an API gateway, BullMQ job queues, Kafka events, and Docker Compose orchestration.",
+    tech: ["NestJS", "Prisma", "PostgreSQL", "Redis", "Kafka", "Docker", "BullMQ"],
     githubUrl: "https://github.com/faizkhairi/microservices-demo",
     type: "infra",
     featured: false,
@@ -270,7 +279,7 @@ export const experiences: Experience[] = [
       "Co-built the clickable prototype, then took over the core NestJS and Nuxt codebases and laid the groundwork the team built on: the first CI/CD pipelines, the frontend Docker setup, developer guides, shared patterns and worked examples",
       "Owned CI/CD and releases for 10 services across 5 environments with Gitea Actions; codified the production AWS ECS stacks (EC2 launch type) as CloudFormation with drift checks and automated deploys, then trained the in-house DevOps team to run them",
       "Reviewed the team's pull requests and trained engineers on the Git workflow",
-      "Contained an attack on the self-hosted Git server and took AWS Security Hub critical controls from 9 failing to 0",
+      "Led security hardening of the self-hosted Git server and AWS accounts",
       "Cut slow listing endpoints from about 20 s to under 100 ms by rewriting MySQL queries and adding an index",
       "AIDevX: deployed a self-hosted LLM stack (vLLM) on a client GPU server with a Podman CD pipeline; React, Vite, LLM + RAG",
     ],
@@ -284,12 +293,12 @@ export const experiences: Experience[] = [
     description:
       "Side projects and upstream contributions on my own time: web apps, a mobile app, and published npm and PyPI packages.",
     achievements: [
-      "Shipped 17 projects: web apps, mobile app, npm/PyPI packages",
+      "Shipped 18 projects: web apps, mobile app, npm/PyPI packages",
       "Published 6 packages to npm + PyPI registries (3 CLIs, 2 JS libraries, 1 Python package)",
       "Contributed 15 merged PRs across 11 open-source repos: nuxt/ui (×2), biomejs/biome (×2), nusmods (×2), langgenius/dify, directus/directus, wevm/wagmi, microsoft/physical-ai-toolchain, eslint-stylistic, and others",
       "CI-tested public starters: Spring Boot + Vue (Java 25, Spring Security, JUnit 5, Testcontainers) and Laravel + Vue (Inertia, Sanctum, PHPUnit, PHPStan, Playwright)",
       "Built multi-provider AI code review system (OpenAI + Claude) with streaming output",
-      "Set up CI/CD pipelines (lint, test, build) for the published packages and starters using GitHub Actions",
+      "Set up CI and npm release pipelines (lint, test, build) for the published packages and starters using GitHub Actions",
     ],
     tech: ["Next.js", "React 19", "Vercel AI SDK", "Prisma ORM", "Auth.js", "TypeScript", "Rust", "Vitest", "GitHub Actions"],
   },

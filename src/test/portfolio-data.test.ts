@@ -50,7 +50,7 @@ describe("portfolio data", () => {
       const count = String(projects.length);
       expect(about.highlights.find((h) => h.label === "Projects Shipped")?.value).toBe(count);
       expect(profile.taglines.join(" ")).toContain(`Shipping ${count} projects`);
-      expect(about.summary).toContain(`with ${count} production projects`);
+      expect(about.summary).toContain(`I have built ${count} projects`);
       expect(experiences.flatMap((e) => e.achievements).join(" ")).toContain(`Shipped ${count} projects`);
     });
 
