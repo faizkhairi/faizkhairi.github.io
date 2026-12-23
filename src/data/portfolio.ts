@@ -41,7 +41,7 @@ export const projects: Project[] = [
     title: "Interchange",
     description:
       "Vendor-neutral integration platform and API gateway. Partners call one entry point that authenticates them per system, rate-limits and logs every request, while outbound and scheduled work runs from a Postgres job queue with retries, dead letters and alerts. The live demo runs the whole admin console in your browser as Admin, Operator or Viewer.",
-    tech: ["Next.js 16", "TypeScript", "Drizzle ORM", "Neon PostgreSQL", "Zod v4", "QStash", "Playwright"],
+    tech: ["Next.js 16", "TypeScript", "Drizzle ORM", "Neon PostgreSQL", "Zod v4", "QStash"],
     githubUrl: "https://github.com/faizkhairi/interchange-demo",
     liveUrl: "https://interchange-livid.vercel.app/demo",
     type: "web",
@@ -69,7 +69,7 @@ export const projects: Project[] = [
   {
     title: "ApprovalKit",
     description:
-      "Multi-step approval workflow builder for teams: configurable multi-tenant workflows with ANY/ALL approval modes, snapshotted approvers, append-only audit logs, and an in-app inbox for approvers.",
+      "Multi-step approval workflow builder: organization-scoped workflows with ANY/ALL approval modes, snapshotted approvers, append-only audit logs, and an in-app inbox for approvers.",
     tech: ["Next.js 16", "Prisma 7", "Neon PostgreSQL", "NextAuth v5", "Zod v4", "Shadcn/ui", "TypeScript"],
     githubUrl: "https://github.com/faizkhairi/approvalworkflow",
     type: "web",
@@ -88,7 +88,7 @@ export const projects: Project[] = [
   {
     title: "AI Code Reviewer",
     description:
-      "AI code review tool + GitHub App bot. Paste code for instant streaming review, or use the GitHub App bot (sign-in required) to review pull requests. Supports GPT-4o and Claude Sonnet with 4 review types across 19 languages.",
+      "AI code review tool. Paste code for a streaming review with your own OpenAI or Anthropic key, or try demo mode without one. Supports GPT-4o and Claude Sonnet with 4 review types across 19 languages. The repo also includes a GitHub App that reviews pull requests with GPT-4o.",
     tech: ["Next.js 16", "GitHub App", "Prisma 7", "Neon PostgreSQL", "NextAuth v5", "QStash", "Vercel AI SDK", "TypeScript"],
     liveUrl: "https://ai-code-reviewer-two-pi.vercel.app",
     githubUrl: "https://github.com/faizkhairi/ai-code-reviewer",
