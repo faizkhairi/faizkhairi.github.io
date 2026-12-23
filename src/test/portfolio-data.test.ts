@@ -67,7 +67,7 @@ describe("portfolio data", () => {
     });
 
     it("web projects have live URLs, except those with no public demo", () => {
-      const noDemo = ["ApprovalKit", "Short URL"];
+      const noDemo = ["ApprovalKit"];
       const webProjects = projects.filter((p) => p.type === "web" && !noDemo.includes(p.title));
       expect(webProjects.length).toBeGreaterThan(0);
       webProjects.forEach((p) => {

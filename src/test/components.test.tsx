@@ -50,7 +50,8 @@ describe("Projects", () => {
   it("renders project titles", () => {
     render(<Projects />);
     expect(screen.getByText("AI Code Reviewer")).toBeInTheDocument();
-    expect(screen.getByText("Short URL")).toBeInTheDocument();
+    expect(screen.getByText("Invoicify")).toBeInTheDocument();
+    expect(screen.queryByText("Short URL")).not.toBeInTheDocument();
   });
 
   it("renders project type badges", () => {

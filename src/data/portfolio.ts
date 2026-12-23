@@ -3,7 +3,7 @@ export const profile = {
   title: "Senior Full-Stack Software Engineer",
   taglines: [
     "Building web systems",
-    "Shipping 19 projects across web & mobile",
+    "Shipping 18 projects across web & mobile",
     "Contributing to nuxt/ui, biome & dify",
     "Integrating AI into products",
     "Leading CI/CD and releases",
@@ -16,10 +16,10 @@ export const profile = {
 };
 
 export const about = {
-  summary: `Senior full-stack software engineer (TypeScript, Nuxt/Vue, NestJS, MySQL, AWS) who also leads DevOps and infrastructure. I have 4+ years of experience building web systems and hold a Bachelor of IT in Software Engineering (Universiti Kuala Lumpur, 2024). On a government digital platform I laid the team's groundwork: I took over the core codebases, wrote their first CI/CD pipelines and developer guides, and trained the team on Git. I designed, built and lead its integration hub, an API gateway and job engine that links about 10 external systems, and I ran its releases across five environments on AWS. I also deliver in Java/Spring Boot and PHP/Laravel. On my own time I have built 19 projects and published 6 packages (5 npm, 1 PyPI), and I have 15 merged upstream PRs (nuxt/ui, biomejs/biome, langgenius/dify, directus, and others).`,
+  summary: `Senior full-stack software engineer (TypeScript, Nuxt/Vue, NestJS, MySQL, AWS) who also leads DevOps and infrastructure. I have 4+ years of experience building web systems and hold a Bachelor of IT in Software Engineering (Universiti Kuala Lumpur, 2024). On a government digital platform I laid the team's groundwork: I took over the core codebases, wrote their first CI/CD pipelines and developer guides, and trained the team on Git. I designed, built and lead its integration hub, an API gateway and job engine that links about 10 external systems, and I ran its releases across five environments on AWS. I also deliver in Java/Spring Boot and PHP/Laravel. On my own time I have built 18 projects and published 6 packages (5 npm, 1 PyPI), and I have 15 merged upstream PRs (nuxt/ui, biomejs/biome, langgenius/dify, directus, and others).`,
   highlights: [
     { label: "Years in Production", value: "4+" },
-    { label: "Projects Shipped", value: "19" },
+    { label: "Projects Shipped", value: "18" },
     { label: "Published Packages", value: "6" },
     { label: "Merged Upstream PRs", value: "15" },
   ],
@@ -92,15 +92,6 @@ export const projects: Project[] = [
     tech: ["Next.js 16", "GitHub App", "Prisma 7", "Neon PostgreSQL", "NextAuth v5", "QStash", "Vercel AI SDK", "TypeScript"],
     liveUrl: "https://ai-code-reviewer-two-pi.vercel.app",
     githubUrl: "https://github.com/faizkhairi/ai-code-reviewer",
-    type: "web",
-    featured: true,
-  },
-  {
-    title: "Short URL",
-    description:
-      "URL shortener with click analytics, QR code generation and a dashboard.",
-    tech: ["Next.js 16", "Prisma 7", "Neon PostgreSQL", "Recharts", "TypeScript", "Tailwind"],
-    githubUrl: "https://github.com/faizkhairi/short-url",
     type: "web",
     featured: true,
   },
@@ -302,7 +293,7 @@ export const experiences: Experience[] = [
     description:
       "Side projects and upstream contributions on my own time: web apps, a mobile app, and published npm and PyPI packages.",
     achievements: [
-      "Shipped 19 projects: web apps, mobile app, npm/PyPI packages",
+      "Shipped 18 projects: web apps, mobile app, npm/PyPI packages",
       "Published 6 packages to npm + PyPI registries (3 CLIs, 2 JS libraries, 1 Python package)",
       "Contributed 15 merged PRs across 11 open-source repos: nuxt/ui (×2), biomejs/biome (×2), nusmods (×2), langgenius/dify, directus/directus, wevm/wagmi, microsoft/physical-ai-toolchain, eslint-stylistic, and others",
       "CI-tested public starters: Spring Boot + Vue (Java 25, Spring Security, JUnit 5, Testcontainers) and Laravel + Vue (Inertia, Sanctum, PHPUnit, PHPStan, Playwright)",
