@@ -139,7 +139,7 @@ export const projects: Project[] = [
     title: "loadtest-cli",
     description:
       "CLI tool for benchmarking HTTP endpoints with concurrent requests, latency percentiles (p50/p95/p99), and HTML reports.",
-    tech: ["TypeScript", "Commander.js", "undici", "Chart.js", "chalk"],
+    tech: ["TypeScript", "Commander.js", "Node fetch", "Chart.js", "chalk"],
     githubUrl: "https://github.com/faizkhairi/loadtest-cli",
     npmInstall: "npm i -g @faizkhairi/loadtest-cli",
     type: "cli",
