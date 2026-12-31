@@ -13,7 +13,7 @@ describe("Hero", () => {
   it("renders name and title", () => {
     render(<Hero />);
     expect(screen.getByText("Faiz Khairi")).toBeInTheDocument();
-    expect(screen.getByText("Senior Full-Stack Software Engineer")).toBeInTheDocument();
+    expect(screen.getByText("Full-Stack Software Engineer")).toBeInTheDocument();
   });
 
   it("renders CTA buttons", () => {
